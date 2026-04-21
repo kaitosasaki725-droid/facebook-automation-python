@@ -59,7 +59,7 @@
 
 <br/>
 
-[🚀 Get Started](#-installation) · [✨ Features](#-features) · [📂 Structure](#-project-structure) · [🤝 Contribute](#-contributing) · [📬 Contact](#-contact)
+[🚀 Get Started](#-installation) · [✨ Features](#-features) · [📂 Structure](#-project-structure) · [🤝 Contribute](#-contributing) 
 
 <br/>
 
@@ -332,45 +332,5 @@ git push origin feature/your-feature-name
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8b4f9050-f590-41ac-8c61-0ef37a6f6f65" />
 
 
-## 📬 Contact
-
-Have a question, found a bug, or want to collaborate on a paid project?
-
-| | |
-|---|---|
-| 📩 **Email** | [shuvobbhh@gmail.com](mailto:shuvobbhh@gmail.com) |
-| 💬 **WhatsApp** | [+8801616397082](https://wa.me/8801616397082) |
-| 🌐 **Portfolio / Website** | [mahdi-hasan-shuvo.github.io](https://mahdi-hasan-shuvo.github.io/) |
-
----
-
-## ⭐ Support This Project
-
-If this project saved you time or helped you learn, a star costs nothing and means a lot:
-
-<div align="center">
-
-[![Star this repo](https://img.shields.io/badge/⭐%20Star%20This%20Repo-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Mahdi-hasan-shuvo/Facebook-automation)
-&nbsp;
-[![Fork this repo](https://img.shields.io/badge/🍴%20Fork%20This%20Repo-1877F2?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Mahdi-hasan-shuvo/Facebook-automation/fork)
-&nbsp;
-[![Watch for updates](https://img.shields.io/badge/👁️%20Watch%20Updates-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahdi-hasan-shuvo/Facebook-automation/subscription)
-
-> 📢 **New automation scripts are added regularly — Watch the repo so you don't miss them!**
-
-</div>
-
----
-
-<div align="center">
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1877F2&height=110&section=footer&animation=fadeIn"
-/>
-
-**Made with ❤️ | Please ⭐ Star & 🍴 Fork this project!**
-
-*Built by [Mahdi Hasan Shuvo](https://mahdi-hasan-shuvo.github.io/) · Open Source from Bangladesh 🇧🇩*
 
 </div>
