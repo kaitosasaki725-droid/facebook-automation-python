@@ -55,7 +55,7 @@
 
 <br/>
 
-### 🤖 Automate repetitive Facebook tasks with Python — bulk delete posts, manage groups, invite members, decline spam, and scrape data. Free & open-source.
+### 🤖 Automate repetitive Facebook tasks with Python — bulk delete posts, manage groups, invite members, decline spam, scrape data and post. Free & open-source.
 
 <br/>
 
